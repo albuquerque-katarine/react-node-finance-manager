@@ -77,7 +77,7 @@ Os dados armazenados incluem:
 **1. Clonar o repositório**
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone git@github.com:albuquerque-katarine/react-node-finance-manager.git
 ```
 
 **2. Executar o backend**
