@@ -1,0 +1,21 @@
+
+CREATE DATABASE finance_manager;
+
+USE finance_manager;
+
+CREATE TABLE finances (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    description VARCHAR(200) NOT NULL,
+    value DECIMAL(10,2) NOT NULL,
+    category VARCHAR(100) NOT NULL,
+    type ENUM('RECEITA', 'DESPESA')
+        DEFAULT 'RECEITA',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        ON UPDATE CURRENT_TIMESTAMP
+);
+
+INSERT INTO finances (description, value, category, type)
+VALUES ('Conta de luz', 150.00, 'Moradia', 'DESPESA');
+
+SELECT * FROM finances;
